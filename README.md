@@ -69,6 +69,12 @@ streamlit run app.py
 
 That's it. The app creates its own sample data, so you **don't need any CSV file** to get started.
 
+
+## Project Screenshots
+<img width="938" height="442" alt="image" src="https://github.com/user-attachments/assets/ea5e762d-5803-49f5-9e07-0e4e9e2e6d5d" />
+
+
+
 ## Using Your Own Data
 
 Upload a CSV from the sidebar with these columns(Coming soon):
