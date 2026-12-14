@@ -98,8 +98,7 @@ campus_pulse/
 
 ## Team
 
-Built for a hackathon by **[Your Name / Team Name]**.
+Built for a hackathon by **RoseCookies**.
 
 ---
 
-*Campus Pulse: because the earlier we notice, the more we can help.*
